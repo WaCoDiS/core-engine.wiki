@@ -1,6 +1,6 @@
 ### Integrate new DataEnvelopes and SubsetDefinitions
 
-This section describes the code additions that have to be made so that WaCoDiS Core Engine (Module: _Wacodis Job Definition Evaluator_ can handle new [DataEnvelopes and SubsetDefinition](https://github.com/WaCoDiS/apis-and-workflows).
+This section describes the code additions that have to be made so that WaCoDiS Core Engine (Module: _Wacodis Job Definition Evaluator_) can handle new [DataEnvelopes and SubsetDefinition](https://github.com/WaCoDiS/apis-and-workflows).
 
 ***
 
